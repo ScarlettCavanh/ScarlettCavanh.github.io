@@ -546,9 +546,10 @@ section.featured>p {
 	}
 
 	div.container,
-	div.home-container {
-		max-width: 100em;
-		margin: 0em 4em;
+div.home-container {
+    max-width: 85em;
+    margin: 0em auto;
+    width: calc(100% - 8em);
 	}
 
 	header {
